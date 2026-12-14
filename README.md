@@ -12,3 +12,9 @@ Lenovo Tab M10 FHD plus
 
 
 3.adb push ubuntu.img /data/ubuntu.img
+
+## troubleshoot
+if it doesn't show anything, it could mean work, but idk.
+try it using [sudo dmesg -w] to check the usb
+
+try to do it using [fastboot boot 'boot.img] first
