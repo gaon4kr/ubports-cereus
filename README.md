@@ -19,5 +19,10 @@ try it using [sudo dmesg -w] to check the usb
 
 try to do it using [fastboot boot 'boot.img] first
 
+adb push in twrp = failed, try to do adb push while in custom rom
+(with root)
+
+
 # backup
 backup boot.img first to make sure you can go back to android 
+
