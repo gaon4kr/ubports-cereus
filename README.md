@@ -47,5 +47,4 @@ my phone is hard bricked, don't use this
 try to recover using mtkclient, with battery unplugged
 ./mtk.py w boot /path/to/original_android_boot.img
 
-
-
+./mtk.py payload
