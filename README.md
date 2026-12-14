@@ -48,3 +48,12 @@ try to recover using mtkclient, with battery unplugged
 ./mtk.py w boot /path/to/original_android_boot.img
 
 ./mtk.py payload
+
+the command
+./mtk.py w boot boot.img doesnt work
+
+let's try
+./mtk.py w boot boot.img --preloader preloader_cereus.bin
+
+
+
