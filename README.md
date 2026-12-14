@@ -18,3 +18,6 @@ if it doesn't show anything, it could mean work, but idk.
 try it using [sudo dmesg -w] to check the usb
 
 try to do it using [fastboot boot 'boot.img] first
+
+# backup
+backup boot.img first to make sure you can go back to android 
