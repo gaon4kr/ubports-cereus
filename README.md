@@ -22,7 +22,22 @@ try to do it using [fastboot boot 'boot.img] first
 adb push in twrp = failed, try to do adb push while in custom rom
 (with root)
 
+# example
+(after copy ubuntu.img to sdcard)
+gaon4kr@securekr:~/Documents/ubports-cereus$ adb shell
+certus:/ $ su
+certus:/ # cp /sdcard/ubuntu.img /data/ubuntu.img
+certus:/ # exit
+certus:/ $ exit
+gaon4kr@securekr:~/Documents/ubports-cereus$ stat -c '%s' /data/ubuntu.img
+stat: cannot statx '/data/ubuntu.img': No such file or directory
+gaon4kr@securekr:~/Documents/ubports-cereus$ adb shell
+certus:/ $ stat -c '%s' /data/ubuntu.img
+3145728000
+certus:/ $ 
 
 # backup
 backup boot.img first to make sure you can go back to android 
+
+
 
